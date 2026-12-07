@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rede-001",
+    "rede": "Rede Municipal de Ensino de Alto Paraíso",
+    "uf": "GO",
+    "municipio": "Alto Paraíso de Goiás",
+    "responsavel": "Ana Cláudia Ferreira",
+    "cargo": "Secretária Municipal de Educação",
+    "email": "ana.ferreira@rede-alto-paraiso.exemplo",
+    "telefone": "(62) 90000-0101",
+    "status": "ativo",
+    "ultimaAtualizacao": "2026-11-18"
+  },
+  {
+    "id": "rede-002",
+    "rede": "Rede Municipal de Ensino de Barreirinha",
+    "uf": "AM",
+    "municipio": "Barreirinha",
+    "responsavel": "Raimundo Nonato Souza",
+    "cargo": "Diretor de Ensino",
+    "email": "raimundo.souza@rede-barreirinha.exemplo",
+    "telefone": "(92) 90000-0202",
+    "status": "ativo",
+    "ultimaAtualizacao": "2026-10-30"
+  },
+  {
+    "id": "rede-003",
+    "rede": "Rede Estadual de Ensino do Acre",
+    "uf": "AC",
+    "municipio": "Rio Branco",
+    "responsavel": "Marina Bezerra Lima",
+    "cargo": "Coordenadora de Formação Continuada",
+    "email": "marina.lima@rede-acre.exemplo",
+    "telefone": "(68) 90000-0303",
+    "status": "ativo",
+    "ultimaAtualizacao": "2026-11-05"
+  },
+  {
+    "id": "rede-004",
+    "rede": "Rede Municipal de Ensino de São Félix do Xingu",
+    "uf": "PA",
+    "municipio": "São Félix do Xingu",
+    "responsavel": "Joana Ribeiro da Silva",
+    "cargo": "Secretária Municipal de Educação",
+    "email": "joana.silva@rede-sao-felix.exemplo",
+    "telefone": "(94) 90000-0404",
+    "status": "negociacao",
+    "ultimaAtualizacao": "2026-11-24"
+  },
+  {
+    "id": "rede-005",
+    "rede": "Rede Municipal de Ensino de Sobral",
+    "uf": "CE",
+    "municipio": "Sobral",
+    "responsavel": "Carlos Eduardo Martins",
+    "cargo": "Gerente de Avaliação Educacional",
+    "email": "carlos.martins@rede-sobral.exemplo",
+    "telefone": "(88) 90000-0505",
+    "status": "concluida",
+    "ultimaAtualizacao": "2026-09-12"
+  },
+  {
+    "id": "rede-006",
+    "rede": "Rede Municipal de Ensino de Vitória da Conquista",
+    "uf": "BA",
+    "municipio": "Vitória da Conquista",
+    "responsavel": "Luciana Almeida Prado",
+    "cargo": "Diretora Pedagógica",
+    "email": "luciana.prado@rede-conquista.exemplo",
+    "telefone": "(77) 90000-0606",
+    "status": "ativo",
+    "ultimaAtualizacao": "2026-11-21"
+  },
+  {
+    "id": "rede-007",
+    "rede": "Rede Municipal de Ensino de Chapecó",
+    "uf": "SC",
+    "municipio": "Chapecó",
+    "responsavel": "Fernanda Klein",
+    "cargo": "Coordenadora de Ensino Fundamental",
+    "email": "fernanda.klein@rede-chapeco.exemplo",
+    "telefone": "(49) 90000-0707",
+    "status": "negociacao",
+    "ultimaAtualizacao": "2026-11-27"
+  },
+  {
+    "id": "rede-008",
+    "rede": "Rede Municipal de Ensino de Caruaru",
+    "uf": "PE",
+    "municipio": "Caruaru",
+    "responsavel": "Sérgio Barbosa Nunes",
+    "cargo": "Secretário Municipal de Educação",
+    "email": "sergio.nunes@rede-caruaru.exemplo",
+    "telefone": "(81) 90000-0808",
+    "status": "ativo",
+    "ultimaAtualizacao": "2026-11-14"
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "id": "form-001",
+    "tipo": "formacao",
+    "titulo": "Educação e emergências climáticas: fundamentos para redes municipais",
+    "resumo": "Formação de abertura da série sobre emergências climáticas, apresentando os conceitos, os marcos legais e o papel da rede de ensino no acolhimento das escolas afetadas.",
+    "temas": ["Educação e emergências climáticas", "Gestão escolar"],
+    "publicosAlvo": ["Gestores de rede", "Equipes técnicas"],
+    "ano": 2025,
+    "modalidade": "online",
+    "formato": "continuada",
+    "cargaHoraria": 40,
+    "ementa": [
+      "Emergências climáticas e o direito à educação",
+      "Marcos legais e protocolos de escolas em situação de desastre",
+      "Diagnóstico rápido de impacto na rede",
+      "Plano de continuidade pedagógica"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-002",
+    "tipo": "formacao",
+    "titulo": "Escolas em contexto de emergência climática: infraestrutura e logística",
+    "resumo": "Formação prática sobre adequação de espaços, abastecimento, comunicação e logística de retorno às aulas em territórios atingidos por eventos extremos.",
+    "temas": ["Educação e emergências climáticas"],
+    "publicosAlvo": ["Gestores escolares", "Equipes técnicas"],
+    "ano": 2025,
+    "modalidade": "hibrido",
+    "formato": "pontual",
+    "cargaHoraria": 16,
+    "ementa": [
+      "Avaliação de risco da unidade escolar",
+      "Adequação de espaços e salas temporárias",
+      "Comunicação com famílias e órgãos públicos",
+      "Rotinas de retomada segura"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-003",
+    "tipo": "formacao",
+    "titulo": "Acolhimento e apoio psicossocial em situações de crise",
+    "resumo": "Formação sobre primeiros cuidados psicológicos, escuta protegida e encaminhamento de estudantes e educadores afetados por eventos extremos.",
+    "temas": ["Saúde mental escolar", "Educação e emergências climáticas"],
+    "publicosAlvo": ["Professores", "Coordenadores pedagógicos"],
+    "ano": 2025,
+    "modalidade": "online",
+    "formato": "pontual",
+    "cargaHoraria": 12,
+    "ementa": [
+      "Primeiros cuidados psicológicos na escola",
+      "Sinais de sofrimento agudo e fluxo de encaminhamento",
+      "Cuidado com quem cuida: educadores em crise",
+      "Construção de rede intersetorial"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-004",
+    "tipo": "formacao",
+    "titulo": "Prevenção de crises de ansiedade coletiva na escola",
+    "resumo": "Formação continuada sobre contágio emocional, protocolos de resposta a crises coletivas e construção de um ambiente escolar protetivo.",
+    "temas": ["Saúde mental escolar"],
+    "publicosAlvo": ["Professores", "Coordenadores pedagógicos", "Gestores escolares"],
+    "ano": 2024,
+    "modalidade": "online",
+    "formato": "continuada",
+    "cargaHoraria": 30,
+    "ementa": [
+      "O que é contágio emocional e o que não é",
+      "Protocolo de resposta a crises de ansiedade coletiva",
+      "Comunicação não alarmista com famílias e imprensa",
+      "Práticas restaurativas e pertencimento"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-005",
+    "tipo": "formacao",
+    "titulo": "Recomposição das aprendizagens em contextos de crise",
+    "resumo": "Formação continuada para desenhar percursos de recomposição a partir de diagnóstico de defasagem, com foco nas aprendizagens essenciais por ano escolar.",
+    "temas": ["Recomposição das aprendizagens", "Avaliação e dados educacionais"],
+    "publicosAlvo": ["Coordenadores pedagógicos", "Formadores"],
+    "ano": 2024,
+    "modalidade": "hibrido",
+    "formato": "continuada",
+    "cargaHoraria": 60,
+    "ementa": [
+      "Diagnóstico de defasagem por habilidade",
+      "Curadoria de aprendizagens essenciais",
+      "Agrupamentos flexíveis e tutoria",
+      "Monitoramento trimestral de progresso"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-006",
+    "tipo": "formacao",
+    "titulo": "Avaliação diagnóstica e devolutiva pedagógica",
+    "resumo": "Formação sobre elaboração de instrumentos diagnósticos, leitura de resultados e devolutiva que orienta o planejamento do professor.",
+    "temas": ["Avaliação e dados educacionais"],
+    "publicosAlvo": ["Professores", "Coordenadores pedagógicos"],
+    "ano": 2023,
+    "modalidade": "online",
+    "formato": "continuada",
+    "cargaHoraria": 40,
+    "ementa": [
+      "Matriz de referência e construção de itens",
+      "Análise de distratores e erros recorrentes",
+      "Devolutiva que gera plano de aula",
+      "Painéis de acompanhamento da turma"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-007",
+    "tipo": "formacao",
+    "titulo": "Formação de coordenadores pedagógicos: observação de sala de aula",
+    "resumo": "Formação presencial com ciclos de observação, registro e feedback, voltada ao coordenador que precisa apoiar o professor no dia a dia.",
+    "temas": ["Formação de coordenadores pedagógicos"],
+    "publicosAlvo": ["Coordenadores pedagógicos"],
+    "ano": 2023,
+    "modalidade": "presencial",
+    "formato": "continuada",
+    "cargaHoraria": 48,
+    "ementa": [
+      "Roteiro de observação com foco pedagógico",
+      "Registro objetivo e evidências de aprendizagem",
+      "Conversa de feedback que não constrange",
+      "Plano de acompanhamento individual"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-008",
+    "tipo": "formacao",
+    "titulo": "Liderança e clima escolar para gestores",
+    "resumo": "Formação para diretores e gestores de rede sobre clima escolar, gestão de conflitos e construção de equipes com foco em aprendizagem.",
+    "temas": ["Gestão escolar", "Saúde mental escolar"],
+    "publicosAlvo": ["Gestores escolares", "Gestores de rede"],
+    "ano": 2024,
+    "modalidade": "online",
+    "formato": "continuada",
+    "cargaHoraria": 32,
+    "ementa": [
+      "Medindo clima escolar com instrumentos simples",
+      "Gestão de conflitos e conversas difíceis",
+      "Rotinas de gestão que sustentam o pedagógico",
+      "Plano de melhoria com metas observáveis"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-009",
+    "tipo": "formacao",
+    "titulo": "Fluência leitora na alfabetização: avaliação e intervenção",
+    "resumo": "Formação continuada sobre avaliação de fluência leitora e intervenções por nível de leitura nos anos iniciais.",
+    "temas": ["Alfabetização e leitura"],
+    "publicosAlvo": ["Professores", "Coordenadores pedagógicos"],
+    "ano": 2023,
+    "modalidade": "online",
+    "formato": "continuada",
+    "cargaHoraria": 40,
+    "ementa": [
+      "O que a fluência mede e o que ela não mede",
+      "Aplicação e correção de sondagens",
+      "Agrupamento por nível e rotinas de leitura",
+      "Intervenção com textos adequados ao nível"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-010",
+    "tipo": "formacao",
+    "titulo": "Educação inclusiva: adaptação curricular na prática",
+    "resumo": "Formação sobre desenho universal para aprendizagem e adaptação de atividades para estudantes com deficiência na sala comum.",
+    "temas": ["Educação inclusiva"],
+    "publicosAlvo": ["Professores", "Coordenadores pedagógicos"],
+    "ano": 2024,
+    "modalidade": "online",
+    "formato": "pontual",
+    "cargaHoraria": 20,
+    "ementa": [
+      "Desenho universal para aprendizagem",
+      "Adaptação de objetivo, atividade e avaliação",
+      "Trabalho com o profissional de apoio",
+      "Documentação pedagógica do percurso"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-011",
+    "tipo": "formacao",
+    "titulo": "Formação de formadores: multiplicadores em rede",
+    "resumo": "Formação para profissionais que vão formar outros educadores, com foco em desenho de percurso formativo, materiais e acompanhamento em rede.",
+    "temas": ["Formação de formadores", "Gestão escolar"],
+    "publicosAlvo": ["Formadores", "Equipes técnicas"],
+    "ano": 2022,
+    "modalidade": "hibrido",
+    "formato": "continuada",
+    "cargaHoraria": 56,
+    "ementa": [
+      "Desenho de percurso formativo por competência",
+      "Curadoria e produção de materiais",
+      "Condução de encontros síncronos",
+      "Acompanhamento e avaliação da formação"
+    ],
+    "link": null
+  },
+  {
+    "id": "form-012",
+    "tipo": "formacao",
+    "titulo": "Uso de evidências no planejamento de projetos educacionais",
+    "resumo": "Oficina sobre como transformar levantamentos e dados públicos em decisões de projeto, com critérios de priorização e desenho de indicadores.",
+    "temas": ["Uso de evidências", "Avaliação e dados educacionais"],
+    "publicosAlvo": ["Gestores de rede", "Equipes técnicas"],
+    "ano": 2024,
+    "modalidade": "online",
+    "formato": "pontual",
+    "cargaHoraria": 8,
+    "ementa": [
+      "Onde buscar evidências confiáveis",
+      "Leitura crítica de levantamentos",
+      "Priorização por impacto e viabilidade",
+      "Indicadores de processo e de resultado"
+    ],
+    "link": null
+  }
+]

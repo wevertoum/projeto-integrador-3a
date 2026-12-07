@@ -1,0 +1,23 @@
+{
+  "name": "acervo-vozes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicação cliente-servidor de consulta ao acervo de formações e publicações da Vozes da Educação",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "cert": "bash scripts/generate-cert.sh",
+    "build": "tsc -p tsconfig.json",
+    "prestart": "npm run build",
+    "start": "node dist/src/server.js",
+    "serve": "node dist/src/server.js",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "setup": "npm run cert && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

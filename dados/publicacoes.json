@@ -1,0 +1,122 @@
+[
+  {
+    "id": "pub-001",
+    "tipo": "publicacao",
+    "titulo": "Educação e emergências climáticas: fundamentos conceituais",
+    "resumo": "Primeiro guia da série lançada na COP 30, com os fundamentos para escolas da Amazônia Legal atuarem em contextos de emergências climáticas.",
+    "temas": ["Educação e emergências climáticas"],
+    "publicosAlvo": ["Gestores de rede", "Gestores escolares", "Equipes técnicas"],
+    "ano": 2025,
+    "categoria": "guia",
+    "paginas": 48,
+    "link": "https://vozesdaeducacao.com.br/projetos-executados/"
+  },
+  {
+    "id": "pub-002",
+    "tipo": "publicacao",
+    "titulo": "Educação e emergências climáticas: logística e infraestrutura",
+    "resumo": "Segundo guia da série, com orientações práticas sobre logística, abastecimento e infraestrutura escolar em territórios atingidos.",
+    "temas": ["Educação e emergências climáticas"],
+    "publicosAlvo": ["Gestores escolares", "Equipes técnicas"],
+    "ano": 2025,
+    "categoria": "guia",
+    "paginas": 36,
+    "link": "https://vozesdaeducacao.com.br/projetos-executados/"
+  },
+  {
+    "id": "pub-003",
+    "tipo": "publicacao",
+    "titulo": "Educação e emergências climáticas: acolhimento e apoio psicossocial",
+    "resumo": "Terceiro guia da série, com diretrizes de acolhimento e apoio psicossocial para estudantes e equipes escolares.",
+    "temas": ["Educação e emergências climáticas", "Saúde mental escolar"],
+    "publicosAlvo": ["Professores", "Coordenadores pedagógicos", "Gestores escolares"],
+    "ano": 2025,
+    "categoria": "guia",
+    "paginas": 40,
+    "link": "https://vozesdaeducacao.com.br/projetos-executados/"
+  },
+  {
+    "id": "pub-004",
+    "tipo": "publicacao",
+    "titulo": "Boas práticas de saúde mental em escolas: um olhar para 8 países",
+    "resumo": "Levantamento internacional sobre programas de saúde mental escolar em oito países, com análise de evidências e recomendações para redes brasileiras.",
+    "temas": ["Saúde mental escolar"],
+    "publicosAlvo": ["Gestores de rede", "Coordenadores pedagógicos"],
+    "ano": 2022,
+    "categoria": "levantamento",
+    "paginas": 62,
+    "link": "https://vozesdaeducacao.com.br/wp-content/uploads/2022/04/Levantamento-Internacional-de-Boas-Praticas-de-Saude-Mental-Escolar.pdf"
+  },
+  {
+    "id": "pub-005",
+    "tipo": "publicacao",
+    "titulo": "Estratégias de recomposição das aprendizagens: levantamento internacional",
+    "resumo": "Mapeamento de programas de recomposição das aprendizagens já implementados, com resultados baseados em evidências e critérios de adaptação ao Brasil.",
+    "temas": ["Recomposição das aprendizagens"],
+    "publicosAlvo": ["Gestores de rede", "Formadores", "Equipes técnicas"],
+    "ano": 2021,
+    "categoria": "levantamento",
+    "paginas": 54,
+    "link": "https://vozesdaeducacao.com.br/wp-content/uploads/2022/04/Levantamento-Internacional-Estrategias-Recomposicao-Aprendizagens.pdf"
+  },
+  {
+    "id": "pub-006",
+    "tipo": "publicacao",
+    "titulo": "Educação e Coronavírus",
+    "resumo": "Plataforma gratuita com orientações, protocolos e materiais para redes de ensino durante a pandemia de covid-19.",
+    "temas": ["Recomposição das aprendizagens", "Gestão escolar"],
+    "publicosAlvo": ["Gestores de rede", "Gestores escolares", "Professores"],
+    "ano": 2020,
+    "categoria": "plataforma",
+    "paginas": null,
+    "link": "https://educacaoecoronavirus.com.br/"
+  },
+  {
+    "id": "pub-007",
+    "tipo": "publicacao",
+    "titulo": "Forma e Informa",
+    "resumo": "Plataforma com soluções de formação e informação para redes municipais no período pós-pandemia.",
+    "temas": ["Formação de formadores", "Gestão escolar"],
+    "publicosAlvo": ["Gestores de rede", "Formadores"],
+    "ano": 2021,
+    "categoria": "plataforma",
+    "paginas": null,
+    "link": "https://formaeinforma.com.br/"
+  },
+  {
+    "id": "pub-008",
+    "tipo": "publicacao",
+    "titulo": "Formação de professores no Brasil: panorama dos currículos de pedagogia",
+    "resumo": "Levantamento sobre a organização curricular dos cursos de pedagogia e o espaço dado à prática de sala de aula e à alfabetização.",
+    "temas": ["Formação de formadores", "Alfabetização e leitura"],
+    "publicosAlvo": ["Gestores de rede", "Formadores"],
+    "ano": 2023,
+    "categoria": "levantamento",
+    "paginas": 44,
+    "link": null
+  },
+  {
+    "id": "pub-009",
+    "tipo": "publicacao",
+    "titulo": "Ensino médio e ENEM: o que os dados dizem sobre acesso ao ensino superior",
+    "resumo": "Análise de dados de participação e desempenho no ENEM para discutir desigualdades de acesso ao ensino superior entre redes e territórios.",
+    "temas": ["Ensino médio e ENEM", "Avaliação e dados educacionais"],
+    "publicosAlvo": ["Gestores de rede", "Equipes técnicas"],
+    "ano": 2023,
+    "categoria": "artigo",
+    "paginas": 18,
+    "link": null
+  },
+  {
+    "id": "pub-010",
+    "tipo": "publicacao",
+    "titulo": "Clima escolar e gestão: evidências internacionais para redes municipais",
+    "resumo": "Sistematização de evidências sobre clima escolar e práticas de gestão que mais influenciam a aprendizagem em redes públicas.",
+    "temas": ["Gestão escolar", "Saúde mental escolar"],
+    "publicosAlvo": ["Gestores escolares", "Gestores de rede"],
+    "ano": 2024,
+    "categoria": "levantamento",
+    "paginas": 38,
+    "link": null
+  }
+]
